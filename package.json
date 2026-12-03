@@ -1,0 +1,11 @@
+{
+  "name": "celia-baptiste",
+  "version": "1.0.0",
+  "description": "Site de mariage de Célia & Baptiste — site statique + API RSVP (SQLite)",
+  "private": true,
+  "type": "commonjs",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node server/server.js"
+  }
+}
